@@ -1,0 +1,16 @@
+{
+  "actorSpecification": 1,
+  "name": "github-repo-intel",
+  "title": "GitHub Repository Intelligence & Open-Source Health Auditor",
+  "description": "Zero-proxy official api.github.com repository intelligence extractor. Works unauthenticated or with an optional GitHub token to extract stars, forks, open issues, latest release, SPDX license, bus-factor/activity signals, SECURITY.md/CONTRIBUTING.md presence, and a deterministic 0-100 Repo Health Score.",
+  "version": "1.0",
+  "buildTag": "latest",
+  "meta": {
+    "templateId": "js-empty"
+  },
+  "input": "./input_schema.json",
+  "output": "./output_schema.json",
+  "dockerfile": "../Dockerfile",
+  "minMemoryMbytes": 128,
+  "maxMemoryMbytes": 256
+}

@@ -1,0 +1,11 @@
+{
+  "actorOutputSchemaVersion": 1,
+  "title": "GitHub Repository Intelligence & Health Score Dataset",
+  "properties": {
+    "results": {
+      "type": "string",
+      "title": "Per-Repository Health Scores & Signals",
+      "template": "{{links.apiDefaultDatasetUrl}}/items"
+    }
+  }
+}

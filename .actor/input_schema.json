@@ -1,0 +1,42 @@
+{
+  "title": "GitHub Repository Intelligence & Health Auditor Input",
+  "type": "object",
+  "schemaVersion": 1,
+  "properties": {
+    "repos": {
+      "title": "GitHub Repositories",
+      "type": "array",
+      "description": "List of 1 to 200 GitHub repositories in 'owner/repo' format or full GitHub URLs (e.g. facebook/react).",
+      "editor": "stringList",
+      "default": ["facebook/react"],
+      "items": { "type": "string" },
+      "minItems": 1,
+      "maxItems": 200
+    },
+    "githubToken": {
+      "title": "GitHub Personal Access Token (Optional)",
+      "type": "string",
+      "description": "Optional GitHub token to raise API rate limit from 60 req/hr (unauthenticated) to 5,000 req/hr.",
+      "editor": "textfield",
+      "isSecret": true,
+      "default": ""
+    },
+    "concurrency": {
+      "title": "Concurrency",
+      "type": "integer",
+      "description": "Maximum concurrent repositories audited (1 to 10).",
+      "default": 3,
+      "minimum": 1,
+      "maximum": 10
+    },
+    "timeoutMs": {
+      "title": "Request Timeout (ms)",
+      "type": "integer",
+      "description": "Per-HTTP-request timeout in milliseconds (3000 to 30000).",
+      "default": 10000,
+      "minimum": 3000,
+      "maximum": 30000
+    }
+  },
+  "required": ["repos"]
+}
