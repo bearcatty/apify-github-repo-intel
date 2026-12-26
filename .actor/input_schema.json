@@ -8,8 +8,12 @@
       "type": "array",
       "description": "List of 1 to 200 GitHub repositories in 'owner/repo' format or full GitHub URLs (e.g. facebook/react).",
       "editor": "stringList",
-      "default": ["facebook/react"],
-      "items": { "type": "string" },
+      "default": [
+        "facebook/react"
+      ],
+      "items": {
+        "type": "string"
+      },
       "minItems": 1,
       "maxItems": 200
     },
@@ -18,8 +22,7 @@
       "type": "string",
       "description": "Optional GitHub token to raise API rate limit from 60 req/hr (unauthenticated) to 5,000 req/hr.",
       "editor": "textfield",
-      "isSecret": true,
-      "default": ""
+      "isSecret": true
     },
     "concurrency": {
       "title": "Concurrency",
@@ -38,5 +41,7 @@
       "maximum": 30000
     }
   },
-  "required": ["repos"]
+  "required": [
+    "repos"
+  ]
 }
